@@ -87,23 +87,29 @@ export default function Categories({ categories, toggleDarkMode }) {
   };
 
   const handleOrder = (category, type) => {
-    if (category === "Films" && type === "link") {
+    if (category === "Director" && type === "link") {
       return 3;
     }
-    if (category === "Films" && type === "span") {
+    if (category === "Director" && type === "span") {
       return 4;
     }
-    if (category === "Editing" && type === "link") {
+    if (category === "Editor" && type === "link") {
       return 5;
     }
-    if (category === "Editing" && type === "span") {
+    if (category === "Editor" && type === "span") {
       return 6;
     }
-    if (category === "Reel" && type === "link") {
+    if (category === "Shorts" && type === "link") {
       return 7;
     }
-    if (category === "Reel" && type === "span") {
+    if (category === "Shorts" && type === "span") {
       return 8;
+    }
+    if (category === "Showreel" && type === "link") {
+      return 9;
+    }
+    if (category === "Showreel" && type === "span") {
+      return 10;
     }
   };
 
@@ -123,7 +129,7 @@ export default function Categories({ categories, toggleDarkMode }) {
             className={handleClasses(
               selectedCat,
               category.title,
-              toggleDarkMode
+              toggleDarkMode,
             )}
             style={{ order: handleOrder(category.title, "link") }}
           >

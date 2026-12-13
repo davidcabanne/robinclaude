@@ -30,35 +30,14 @@ const Nav = styled.nav`
   }
 `;
 
-export default function Navigation({ selectedCat }) {
+export default function Navigation() {
   const router = useRouter();
 
   return (
     <Nav>
       <ul>
         <li>
-          <Link
-            href={`/?category=films`}
-            className={selectedCat === "films" ? "active" : ""}
-          >
-            Films
-          </Link>
-        </li>
-        <li>
-          <Link
-            href={`/?category=editing`}
-            className={selectedCat === "editing" ? "active" : ""}
-          >
-            Editing
-          </Link>
-        </li>
-        <li>
-          <Link
-            href={`/?category=reel`}
-            className={selectedCat === "reel" ? "active" : ""}
-          >
-            Reel
-          </Link>
+          <Link href={`/`}>Works</Link>
         </li>
         <li>
           <Link
