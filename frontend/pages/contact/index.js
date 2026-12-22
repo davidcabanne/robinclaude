@@ -6,7 +6,6 @@ import Section from "@/components/Section";
 import Group from "@/components/contact/Group";
 import Footer from "@/components/contact/Footer";
 import Title from "@/components/contact/Title";
-import Button from "@/components/common/Button";
 
 import instagram from "../../public/images/instagram.svg";
 import vimeo from "../../public/images/vimeo.svg";
@@ -28,13 +27,30 @@ const Contact = ({ toggleDarkMode, handleToggleDarkMode }) => {
             }}
           >
             <p>
-              I am a filmmaker based in Bordeaux, France. I've been working for
-              ten years on team projects as an editor and on smaller projects as
-              a director. I enjoy documenting and showcasing the work of others,
-              particularly in the fields of sport and music.
+              I am a filmmaker based in Bordeaux, France, with over 10 years of
+              experience working as both a director and an editor.
             </p>
-            <p>Please reach out if you are interested in collaborating!</p>
-            <Button>Email me!</Button>
+            <p>
+              I’m particularly drawn to documenting and showcasing the work and
+              stories of others, with a special interest in the worlds of sport
+              and culture.
+            </p>
+            <p>
+              Feel free to get in touch if you’d like to{" "}
+              <a
+                href="mailto:robinclaude.contact@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  color: "inherit",
+                  fontWeight: 700,
+                  textDecoration: "underline",
+                }}
+              >
+                collaborate
+              </a>
+              !
+            </p>
             <Footer>
               <p>You can also watch my stuffs on</p>
               <a
