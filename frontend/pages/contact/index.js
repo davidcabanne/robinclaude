@@ -5,7 +5,6 @@ import Layout from "@/components/Layout";
 import Section from "@/components/Section";
 import Group from "@/components/contact/Group";
 import Footer from "@/components/contact/Footer";
-import Title from "@/components/contact/Title";
 
 import instagram from "../../public/images/instagram.svg";
 import vimeo from "../../public/images/vimeo.svg";
@@ -17,7 +16,6 @@ const Contact = ({ toggleDarkMode, handleToggleDarkMode }) => {
       handleToggleDarkMode={handleToggleDarkMode}
     >
       <Section>
-        <Title toggleDarkMode={toggleDarkMode}>Get in touch</Title>
         <Group>
           <div
             style={{
